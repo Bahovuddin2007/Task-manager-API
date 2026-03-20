@@ -33,3 +33,10 @@ This API allows users to create tasks and manage their status.
 - Full CRUD operations are supported
 
 The API is designed following REST principles.
+
+
+## 🎯 Why I built this
+
+This project was built to practice backend development and understand how real-world APIs work.
+
+It simulates a simple task management system with user-task relationships.
