@@ -22,3 +22,14 @@ Backend API for managing tasks and users built with FastAPI and SQLAlchemy.
 - SQLAlchemy
 - SQLite
 - Uvicorn
+
+## ⚡ How it works
+
+This API allows users to create tasks and manage their status.
+
+- Each task belongs to a user
+- Tasks can be marked as completed
+- You can filter tasks by status
+- Full CRUD operations are supported
+
+The API is designed following REST principles.
